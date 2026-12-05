@@ -1,0 +1,8 @@
+# Пример файла переменных. Скопируй в terraform.tfvars и заполни.
+# terraform.tfvars в .gitignore — реальные значения не коммитим.
+
+cloud_id    = "b1gXXXXXXXXXXXXXXXXX"
+folder_id   = "b1gYYYYYYYYYYYYYYYYY"
+cluster_name = "demo-k8s"
+zone         = "ru-central1-a"
+node_count   = 2
